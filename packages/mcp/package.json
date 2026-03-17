@@ -1,5 +1,5 @@
 {
-  "name": "@okx_ai/okx-trade-mcp",
+  "name": "@iflow-mcp/okx-agent-trade-kit",
   "version": "1.2.4",
   "description": "OKX MCP Server - Model Context Protocol server for OKX exchange",
   "type": "module",
@@ -7,7 +7,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "okx-trade-mcp": "dist/index.js"
+    "iflow-mcp_okx-agent-trade-kit": "dist/index.js"
   },
   "files": ["dist", "scripts", "README.md"],
   "publishConfig": { "access": "public" },
